@@ -1,0 +1,118 @@
+@import url("https://cdn.jsdelivr.net/gh/lscambo13/ElegantFin@main/Theme/ElegantFin-jellyfin-theme-build-latest-minified.css");
+
+:root {
+    --extraCardButtonsVisibility: block;
+}
+
+.detailRibbon {
+    background: none;
+}
+
+body.login {
+    background-color: #1e1e2f;
+    color: #ffffff;
+    font-family: "Comic Sans MS", cursive, sans-serif; /* quirky vibe */
+}
+
+.footer {
+    font-size: 0.9em;
+    color: #ffcc00;
+    text-align: center;
+    margin-top: 10px;
+}
+
+button {
+    background-color: #ff6600;
+    color: #fff;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.skinHeader {
+    background-image: none;
+    backdrop-filter: blur(5px) !important;
+    -webkit-backdrop-filter: blur(5px) !important;
+    transition: background-color 0.3s ease !important;
+}
+
+.emby-tab-button .emby-button-foreground {
+    color: #e3e3e3 !important;
+    transition: 0.3s all linear;
+}
+
+.emby-tab-button:hover .emby-button-foreground {
+    color: #00a4dc !important;
+}
+
+.emby-tab-button-active .emby-button-foreground {
+    color: #00a4dc !important;
+}
+
+.sections {
+    margin-top: 45px;
+}
+
+.backgroundContainer.withBackdrop {
+    opacity: 0.5 !important;
+    backdrop-filter: blur(100px) !important;
+}
+
+.selectContainer {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.selectContainer.trackSelectionFieldContainer {
+    flex-direction: row;
+    align-items: center;
+}
+
+.selectContainer.trackSelectionFieldContainer .selectArrowContainer {
+    transform: translate(0, 25%);
+}
+
+.emby-select {
+    background: rgba(0, 0, 0, 0.1) !important;
+    padding: 10px 15px !important;
+}
+
+.emby-input {
+    background: rgba(0, 0, 0, 0.1) !important;
+    padding: 10px 15px !important;
+}
+
+.selectArrowContainer {
+    transform: translate(0, 10%);
+    padding-right: 5px;
+}
+
+.actionSheet {
+    background: rgba(0, 0, 0, 0.3) !important;
+    backdrop-filter: blur(5px) !important;
+    -webkit-backdrop-filter: blur(5px) !important;
+    transition: background-color 0.3s ease !important;
+    padding: 10px;
+}
+
+.actionSheetMenuItem {
+    border-radius: 10px;
+    transition: 0.3s all linear;
+}
+
+.actionSheetMenuItem:hover {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.checkboxOutline {
+    border-radius: 50% !important;
+    height: 20px !important;
+    width: 20px !important;
+    margin-top: 4.5px;
+}
+
+.itemSelectionPanel {
+    padding: 10px;
+}
